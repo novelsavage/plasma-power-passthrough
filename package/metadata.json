@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "org.novelsavage.plasma.powerindicator",
+        "Name": "パススルー給電",
+        "Description": "外部電源とバッテリーの充放電状態を表示します",
+        "Icon": "network-connect-symbolic",
+        "Category": "System Information",
+        "Version": "2.2.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "Hardware"
+}
